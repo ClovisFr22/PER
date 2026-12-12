@@ -1,0 +1,153 @@
+﻿colonne;role;description;pct_renseigne
+seqn;identifiant;Identifiant du participant;100.0
+cycle;identifiant;Cycle NHANES;100.0
+age;facteur de confusion;Âge (années, plafonné à 80 ou 85);100.0
+femme;facteur de confusion;1 = femme, 0 = homme;100.0
+origine;facteur de confusion;Origine déclarée (RIDRETH1);100.0
+ratio_revenu_pauvrete;facteur de confusion;Revenu du foyer / seuil de pauvreté (0 à 5);91.1
+niveau_etudes;facteur de confusion;Niveau d'études, 1 (< collège) à 5 (diplôme universitaire), adultes de 20 ans et plus;94.4
+enceinte;facteur de confusion;1 = enceinte au moment de l'examen;100.0
+imc;facteur de confusion;Indice de masse corporelle (kg/m²);98.7
+tour_taille;facteur de confusion;Tour de taille (cm);95.2
+pression_systolique;facteur de confusion;Pression systolique moyenne (mmHg);96.2
+pression_diastolique;facteur de confusion;Pression diastolique moyenne (mmHg);96.2
+tabac;facteur de confusion;Statut tabagique : jamais, ancien, actuel;96.5
+cotinine;facteur de confusion;Cotinine sérique (ng/mL), marqueur du tabac;99.9
+alcool_verres_jour;facteur de confusion;Verres d'alcool par jour de consommation, 12 derniers mois;59.3
+diabete;facteur de confusion;Diabète déclaré;99.9
+prediabete;facteur de confusion;Diabète « limite » déclaré;99.9
+hypertension;facteur de confusion;Hypertension déclarée;99.9
+hypercholesterolemie;facteur de confusion;Cholestérol élevé déclaré;83.8
+insuffisance_cardiaque;facteur de confusion;Insuffisance cardiaque déclarée;94.3
+coronaropathie;facteur de confusion;Maladie coronarienne déclarée;94.1
+angor;facteur de confusion;Angine de poitrine déclarée;94.2
+infarctus;facteur de confusion;Infarctus déclaré;94.3
+avc;facteur de confusion;AVC déclaré;94.4
+emphyseme;facteur de confusion;Emphysème déclaré;94.4
+bronchite_chronique;facteur de confusion;Bronchite chronique déclarée;94.3
+maladie_foie;facteur de confusion;Maladie du foie déclarée;94.3
+probleme_thyroide;facteur de confusion;Problème de thyroïde déclaré;94.3
+arthrite;facteur de confusion;Arthrite / arthrose déclarée;94.3
+goutte;facteur de confusion;Goutte déclarée;82.6
+cancer;facteur de confusion;Cancer déclaré;94.4
+asthme;facteur de confusion;Asthme déclaré;99.9
+maladie_renale;facteur de confusion;Maladie rénale déclarée;94.3
+score_depression_phq9;facteur de confusion;Score de dépression PHQ-9 (0 à 27);90.8
+sodium;biomarqueur;Sodium (mmol/L);100.0
+potassium;biomarqueur;Potassium (mmol/L);100.0
+chlore;biomarqueur;Chlore (mmol/L);100.0
+bicarbonates;biomarqueur;Bicarbonates (mmol/L);99.8
+calcium;biomarqueur;Calcium total (mg/dL);99.9
+phosphore;biomarqueur;Phosphore (mg/dL);100.0
+glucose_serique;biomarqueur;Glucose sérique (pas forcément à jeun) (mg/dL);100.0
+creatinine;biomarqueur;Créatinine (corrigée pour 2005-2006) (mg/dL);100.0
+uree;biomarqueur;Urée sanguine (BUN) (mg/dL);100.0
+acide_urique;biomarqueur;Acide urique (mg/dL);100.0
+albumine;biomarqueur;Albumine (g/dL);100.0
+proteines;biomarqueur;Protéines totales (g/dL);99.9
+alat;biomarqueur;ALAT (transaminase) (U/L);99.8
+asat;biomarqueur;ASAT (transaminase) (U/L);99.7
+ggt;biomarqueur;Gamma-GT (U/L);100.0
+pal;biomarqueur;Phosphatases alcalines (U/L);100.0
+bilirubine;biomarqueur;Bilirubine totale (mg/dL);99.9
+ldh;biomarqueur;LDH (U/L);99.4
+cpk;biomarqueur;CPK (enzyme musculaire) (U/L);56.3
+fer;biomarqueur;Fer sérique (µg/dL);99.9
+cholesterol_total;biomarqueur;Cholestérol total (mg/dL);100.0
+hdl;biomarqueur;HDL-cholestérol (mg/dL);100.0
+ldl;biomarqueur;LDL-cholestérol (sous-échantillon à jeun) (mg/dL);47.0
+triglycerides;biomarqueur;Triglycérides (sous-échantillon à jeun) (mg/dL);47.9
+glucose_jeun;biomarqueur;Glucose à jeun (sous-échantillon à jeun) (mg/dL);48.4
+insuline;biomarqueur;Insuline à jeun (sous-échantillon à jeun) (µU/mL);27.6
+hba1c;biomarqueur;Hémoglobine glyquée (HbA1c) (%);99.8
+vitamine_b12;biomarqueur;Vitamine B12 (pg/mL);27.3
+tsh;biomarqueur;TSH (thyroïde) (mUI/L);24.3
+leucocytes;biomarqueur;Leucocytes (10^3/µL);99.8
+hemoglobine;biomarqueur;Hémoglobine (g/dL);99.8
+plaquettes;biomarqueur;Plaquettes (10^3/µL);99.8
+vgm;biomarqueur;Volume globulaire moyen (fL);99.8
+dfg;biomarqueur;Débit de filtration glomérulaire estimé, CKD-EPI 2021 (mL/min/1,73 m²);100.0
+crp;biomarqueur;Protéine C réactive (mg/L), CRP standard 2005-2010 et ultrasensible 2015-2018;71.4
+wtmec2yr;plan de sondage;Poids de sondage examen, 2 ans;100.0
+wtmec14yr;plan de sondage;Poids de sondage examen, 7 cycles combinés;100.0
+wtsaf2yr;plan de sondage;Poids de sondage sous-échantillon à jeun, 2 ans;48.5
+wtsaf14yr;plan de sondage;Poids de sondage sous-échantillon à jeun, 7 cycles combinés;48.5
+sdmvpsu;plan de sondage;Unité primaire d'échantillonnage;100.0
+sdmvstra;plan de sondage;Strate d'échantillonnage;100.0
+t_statines;traitement;1 = prend : Statines (niv. 3);100.0
+t_fibrates;traitement;1 = prend : Fibrates (niv. 3);100.0
+t_bb_cardioselectifs;traitement;1 = prend : Bêtabloquants cardiosélectifs (niv. 3);100.0
+t_bb_non_cardioselectifs;traitement;1 = prend : Bêtabloquants non cardiosélectifs (niv. 3);100.0
+t_iec;traitement;1 = prend : Inhibiteurs de l'enzyme de conversion (niv. 2);100.0
+t_ara2;traitement;1 = prend : Antagonistes de l'angiotensine II (niv. 2);100.0
+t_inhibiteurs_calciques;traitement;1 = prend : Inhibiteurs calciques (niv. 2);100.0
+t_diur_thiazidiques;traitement;1 = prend : Diurétiques thiazidiques (niv. 3);100.0
+t_diur_anse;traitement;1 = prend : Diurétiques de l'anse (niv. 3);100.0
+t_diur_epargneurs_k;traitement;1 = prend : Diurétiques épargneurs de potassium (niv. 3);100.0
+t_antiagregants;traitement;1 = prend : Antiagrégants plaquettaires (niv. 3);100.0
+t_anticoagulants;traitement;1 = prend : Anticoagulants (niv. 2);100.0
+t_biguanides;traitement;1 = prend : Biguanides – metformine (niv. 3);100.0
+t_sulfamides_hypoglycemiants;traitement;1 = prend : Sulfamides hypoglycémiants (niv. 3);100.0
+t_insuline;traitement;1 = prend : Insuline (niv. 3);100.0
+t_glitazones;traitement;1 = prend : Thiazolidinediones (niv. 3);100.0
+t_hormones_thyroidiennes;traitement;1 = prend : Hormones thyroïdiennes (niv. 2);100.0
+t_antihyperuricemiants;traitement;1 = prend : Antihyperuricémiants – allopurinol (niv. 2);100.0
+t_bisphosphonates;traitement;1 = prend : Bisphosphonates (niv. 3);100.0
+t_mineraux_electrolytes;traitement;1 = prend : Minéraux et électrolytes, dont potassium (niv. 2);100.0
+t_glucocorticoides;traitement;1 = prend : Glucocorticoïdes (niv. 3);100.0
+t_contraceptifs;traitement;1 = prend : Contraceptifs (niv. 3);100.0
+t_oestrogenes;traitement;1 = prend : Œstrogènes hors contraceptifs, ex. traitement de la ménopause (niv. 3);100.0
+t_ipp;traitement;1 = prend : Inhibiteurs de la pompe à protons (niv. 2);100.0
+t_anti_h2;traitement;1 = prend : Antihistaminiques H2 (niv. 2);100.0
+t_isrs;traitement;1 = prend : Antidépresseurs ISRS (niv. 3);100.0
+t_irsn;traitement;1 = prend : Antidépresseurs IRSN (niv. 3);100.0
+t_tricycliques;traitement;1 = prend : Antidépresseurs tricycliques (niv. 3);100.0
+t_antipsychotiques_atypiques;traitement;1 = prend : Antipsychotiques atypiques (niv. 3);100.0
+t_benzodiazepines;traitement;1 = prend : Benzodiazépines (niv. 3);100.0
+t_gabapentinoides;traitement;1 = prend : Analogues du GABA – gabapentine, prégabaline (niv. 3);100.0
+t_ains;traitement;1 = prend : Anti-inflammatoires non stéroïdiens (niv. 3);100.0
+t_salicyles;traitement;1 = prend : Salicylés – aspirine (niv. 3);100.0
+t_opioides;traitement;1 = prend : Analgésiques opioïdes, seuls ou en association (niv. 3);100.0
+t_bronchodilatateurs_adrenergiques;traitement;1 = prend : Bronchodilatateurs adrénergiques (niv. 3);100.0
+t_antileucotrienes;traitement;1 = prend : Antileucotriènes (niv. 2);100.0
+t_corticoides_nasaux;traitement;1 = prend : Corticoïdes nasaux (niv. 3);100.0
+t_collyres_glaucome;traitement;1 = prend : Collyres antiglaucomateux (niv. 3);100.0
+duree_statines;traitement;Durée de prise déclarée (jours) : Statines (niv. 3);17.4
+duree_fibrates;traitement;Durée de prise déclarée (jours) : Fibrates (niv. 3);1.4
+duree_bb_cardioselectifs;traitement;Durée de prise déclarée (jours) : Bêtabloquants cardiosélectifs (niv. 3);9.1
+duree_bb_non_cardioselectifs;traitement;Durée de prise déclarée (jours) : Bêtabloquants non cardiosélectifs (niv. 3);2.6
+duree_iec;traitement;Durée de prise déclarée (jours) : Inhibiteurs de l'enzyme de conversion (niv. 2);12.5
+duree_ara2;traitement;Durée de prise déclarée (jours) : Antagonistes de l'angiotensine II (niv. 2);7.0
+duree_inhibiteurs_calciques;traitement;Durée de prise déclarée (jours) : Inhibiteurs calciques (niv. 2);8.5
+duree_diur_thiazidiques;traitement;Durée de prise déclarée (jours) : Diurétiques thiazidiques (niv. 3);9.3
+duree_diur_anse;traitement;Durée de prise déclarée (jours) : Diurétiques de l'anse (niv. 3);3.2
+duree_diur_epargneurs_k;traitement;Durée de prise déclarée (jours) : Diurétiques épargneurs de potassium (niv. 3);1.9
+duree_antiagregants;traitement;Durée de prise déclarée (jours) : Antiagrégants plaquettaires (niv. 3);3.2
+duree_anticoagulants;traitement;Durée de prise déclarée (jours) : Anticoagulants (niv. 2);2.1
+duree_biguanides;traitement;Durée de prise déclarée (jours) : Biguanides – metformine (niv. 3);7.4
+duree_sulfamides_hypoglycemiants;traitement;Durée de prise déclarée (jours) : Sulfamides hypoglycémiants (niv. 3);4.0
+duree_insuline;traitement;Durée de prise déclarée (jours) : Insuline (niv. 3);3.0
+duree_glitazones;traitement;Durée de prise déclarée (jours) : Thiazolidinediones (niv. 3);1.2
+duree_hormones_thyroidiennes;traitement;Durée de prise déclarée (jours) : Hormones thyroïdiennes (niv. 2);6.3
+duree_antihyperuricemiants;traitement;Durée de prise déclarée (jours) : Antihyperuricémiants – allopurinol (niv. 2);1.3
+duree_bisphosphonates;traitement;Durée de prise déclarée (jours) : Bisphosphonates (niv. 3);1.5
+duree_mineraux_electrolytes;traitement;Durée de prise déclarée (jours) : Minéraux et électrolytes, dont potassium (niv. 2);2.1
+duree_glucocorticoides;traitement;Durée de prise déclarée (jours) : Glucocorticoïdes (niv. 3);1.8
+duree_contraceptifs;traitement;Durée de prise déclarée (jours) : Contraceptifs (niv. 3);2.8
+duree_oestrogenes;traitement;Durée de prise déclarée (jours) : Œstrogènes hors contraceptifs, ex. traitement de la ménopause (niv. 3);1.1
+duree_ipp;traitement;Durée de prise déclarée (jours) : Inhibiteurs de la pompe à protons (niv. 2);8.7
+duree_anti_h2;traitement;Durée de prise déclarée (jours) : Antihistaminiques H2 (niv. 2);2.4
+duree_isrs;traitement;Durée de prise déclarée (jours) : Antidépresseurs ISRS (niv. 3);6.4
+duree_irsn;traitement;Durée de prise déclarée (jours) : Antidépresseurs IRSN (niv. 3);1.6
+duree_tricycliques;traitement;Durée de prise déclarée (jours) : Antidépresseurs tricycliques (niv. 3);1.0
+duree_antipsychotiques_atypiques;traitement;Durée de prise déclarée (jours) : Antipsychotiques atypiques (niv. 3);1.3
+duree_benzodiazepines;traitement;Durée de prise déclarée (jours) : Benzodiazépines (niv. 3);3.6
+duree_gabapentinoides;traitement;Durée de prise déclarée (jours) : Analogues du GABA – gabapentine, prégabaline (niv. 3);2.6
+duree_ains;traitement;Durée de prise déclarée (jours) : Anti-inflammatoires non stéroïdiens (niv. 3);5.0
+duree_salicyles;traitement;Durée de prise déclarée (jours) : Salicylés – aspirine (niv. 3);1.3
+duree_opioides;traitement;Durée de prise déclarée (jours) : Analgésiques opioïdes, seuls ou en association (niv. 3);6.3
+duree_bronchodilatateurs_adrenergiques;traitement;Durée de prise déclarée (jours) : Bronchodilatateurs adrénergiques (niv. 3);4.3
+duree_antileucotrienes;traitement;Durée de prise déclarée (jours) : Antileucotriènes (niv. 2);1.3
+duree_corticoides_nasaux;traitement;Durée de prise déclarée (jours) : Corticoïdes nasaux (niv. 3);1.8
+duree_collyres_glaucome;traitement;Durée de prise déclarée (jours) : Collyres antiglaucomateux (niv. 3);1.2
+nb_medicaments;traitement;Nombre de médicaments différents déclarés;100.0
