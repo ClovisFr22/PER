@@ -1,0 +1,5 @@
+table_analyse.csv : la table d'analyse avec ses 37 838 lignes et 152 colonnes
+
+dictionnaire_table_analyse.csv : pour comprendre chaque colonne (titre + catégorie + description + % renseigné)
+
+disponibilite_biomarqueurs.csv : quel % de la population du sondage a renseigné le résultat de prise de sang pour un certain biomarqueur
