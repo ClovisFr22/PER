@@ -34,3 +34,5 @@ https://docs.google.com/presentation/d/1WG9M2L-f1eyGDic48RLmBlNslNIepMaHAcAU3cdH
 Cours causal ai pour les nuls : https://chatgpt.com/s/t_6b054ec157b08191b2afa8bb5a9fbcb9
 
 causal ai : how to choose a model : https://www.pywhy.org/EconML/spec/comparison.html
+
+lien rapport intermédiaire : https://docs.google.com/document/d/1amt9m13FqSsSr6XGqkcTUQCCPrGDN3y04w6vUbLc2nw/edit?usp=sharing 
